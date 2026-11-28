@@ -1,0 +1,6 @@
+{
+  "name": "KinoAtlas",
+  "description": "Multilingual cinema discovery and HLS streaming player powered by live VOD catalog search in Korean, Chinese, English, and Thai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
